@@ -1,0 +1,20 @@
+/* Elegant Wedding theme (gold/white) */
+:root{
+  --bg:#fffdf9;
+  --accent:#b8860b;
+  --muted:#6b6b6b;
+  --card:#fff;
+}
+body{font-family:Inter, system-ui, Arial; background:var(--bg); color:#222; margin:0;}
+.container{max-width:980px;margin:0 auto;padding:18px;}
+.site-header{background:linear-gradient(90deg, rgba(184,134,11,0.06), rgba(184,134,11,0.02));border-bottom:1px solid #f0e6d8;}
+.brand{font-family:'Georgia',serif;color:var(--accent);font-size:28px;margin:0;padding:12px 0;display:inline-block;}
+nav{float:right;padding-top:12px;}
+nav a{color:var(--muted);margin-left:14px;text-decoration:none;}
+.hero{padding:40px 0;text-align:center;}
+.hero h2{font-size:36px;margin:0;color:var(--accent);}
+.card{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.04);margin-top:18px;}
+form input, form textarea{width:100%;padding:10px;margin:8px 0;border:1px solid #eee;border-radius:6px;}
+button{background:var(--accent);color:white;padding:10px 16px;border:none;border-radius:8px;cursor:pointer;}
+.site-footer{padding:18px 0;text-align:center;color:var(--muted);margin-top:28px;font-size:14px;}
+#eventsList .event{border-bottom:1px dashed #eee;padding:10px 0;}
